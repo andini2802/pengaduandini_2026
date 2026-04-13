@@ -1,0 +1,242 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    background: #f3efff;
+    color: #333;
+}
+
+/* =========================
+   LAYOUT DASHBOARD
+========================= */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #9575cd, #7e57c2);
+    color: #fff;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 25px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 10px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.sidebar ul li a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(126, 87, 194, 0.1);
+}
+
+.user {
+    color: #7e57c2;
+    font-weight: bold;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.welcome h2 {
+    color: #7e57c2;
+}
+
+/* GRID */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* ACTION CARD */
+.card.action {
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card.action:hover {
+    transform: translateY(-5px);
+}
+
+.card.action h3 {
+    color: #6a1b9a;
+}
+
+.card.action p {
+    color: #666;
+    margin-top: 5px;
+}
+
+.card.action a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #8e24aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+/* khusus halaman login */
+body.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ede7f6, #f3e5f5);
+}
+
+/* wrapper */
+.login-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* card */
+.login-card {
+    width: 340px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(126, 87, 194, 0.2);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* text */
+.login-card h2 {
+    color: #7e57c2;
+    margin-bottom: 5px;
+}
+
+.login-card p {
+    color: #9575cd;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* label */
+.login-card label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #6a1b9a;
+    font-size: 13px;
+}
+
+/* input */
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1c4e9;
+    border-radius: 8px;
+    outline: none;
+    background: #faf7ff;
+}
+
+.login-card input:focus {
+    border-color: #7e57c2;
+    box-shadow: 0 0 5px rgba(126, 87, 194, 0.3);
+}
+
+/* button */
+.btn-primary {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #9575cd, #7e57c2);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #7e57c2, #5e35b1);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        text-align: center;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
